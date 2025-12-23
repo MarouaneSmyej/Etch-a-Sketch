@@ -27,6 +27,7 @@ h1{
     flex-direction: column;
     gap: 100px;
     margin-right: 10px;
+    flex: 0 0 192px;
 }
 
 #gridsize{
@@ -37,12 +38,12 @@ button {
     height: 30px;
     border-radius: 5px;
     border: rgba(150, 123, 4, 0.774) solid;
+    flex-shrink: 0;
 }
 .colors {
     display: flex;
     flex-direction: column;
     gap: 10px;
-    
 }
 .container{
     display: flex;
