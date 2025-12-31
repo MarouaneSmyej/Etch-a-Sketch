@@ -35,14 +35,6 @@ dark.addEventListener("click", (e)=> {
     }
 });
 
-function getRandomColor() {
-    const hexa = "0123456789ABCDEF";
-    let color = "#";
-    for (i = 0; i<6; i++)
-        color += hexa[Math.floor(Math.random()*16)];
-    return color;
-}
-
 function creategrid(size) {
     for (let i = 0; i<size**2; i++){
         const div = document.createElement("div");
